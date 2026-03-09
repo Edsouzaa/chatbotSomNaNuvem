@@ -1,0 +1,82 @@
+version: "3.1"
+
+intents:
+  - cumprimentar
+  - despedir
+  - afirmacao
+  - negacao
+  - duvida_acessar_conta
+  - duvida_aplicativo
+  - duvida_mudar_de_Plano
+
+
+responses:
+  utter_cumprimentar:
+  - text: "Hey! How are you?"
+
+  utter_:
+  - text: "Here is something to cheer you up:"
+    image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_ajuda_aplicativo:
+  - text: "Veja qual desses problemas relacionados ao aplicativo se encaixa com o seu:"
+
+  utter_ajuda_aplicativo_1:
+  - text: "O aplicativo esta travando?"
+
+  utter_ajuda_aplicativo_2:
+  - text: "O aplicativo não esta abrindo?"
+
+  utter_ajuda_aplicativo_3:
+  - text: "O aplicativo não responde aos comandos"
+
+  utter_ajudando_app1:
+  - text: "tente reiniciar o aparelho telefonico"
+
+  utter_ajudando_app2:
+  - text: "tente desinstalar e instalar o aplicativo"
+
+  utter_ajudando_app3:
+  - text: "tente fechar outros aplicativo abertos em segundo plano"
+
+  utter_ajuda_acessar_conta:
+  - text: "Veja qual desses problemas relacionados a conta se encaixa com o seu:"
+
+  utter_ajudando_conta1:
+  - text: "Minha conta não entra"
+
+  utter_ajudando_conta2:
+  - text: "Minha senha foi alterada sem meu saber"
+
+  utter_ajudando_conta3:
+  - text: "Coisas sumiram da minha conta"
+
+  utter_ajuda_plano:
+  - text: "Veja qual desses problemas relacionados ao plano de assinaturas se encaixa com o seu:"
+  utter_happy:
+  - text: "Great, carry on!"
+
+  utter_goodbye:
+  - text: "Bye"
+
+  utter_iamabot:
+  - text: "I am a bot, powered by Rasa."
+
+  utter_issoAjudou:
+  - text: "Seu problema foi resolvido?"
+
+  utter_finalizacaoFeliz:
+  - text: "Fico feliz pelo seu sucesso, tenha um otimo dia"
+
+  utter_finalizaçãoTriste:
+  - text: "É uma pena que os metodos não tenham funcionado"
+  
+  utter_urlDeAjuda:
+  - text: "Central de apoio geral: https://help.SomNaNuvem.com/hc/pt-br"
+
+  utter_medidaFinal:
+  - text: "Entre em contato: https://ApoioSomNaNuvem.com"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
